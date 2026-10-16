@@ -7,7 +7,13 @@
 
   const news = [
     {
-      name: "【応募期間中】2026鳥羽丸フォトコンテストを開催します！",
+      name: "第61回海学祭鳥羽丸体験乗船者募集！",
+      date: "2026-10-16",
+      href: "/news/tobamaru-taiken-26",
+      image: "/news/tobamaru-taiken-26/image.webp",
+    },
+    {
+      name: "【終了】2026鳥羽丸フォトコンテストを開催します！",
       date: "2026-08-02",
       href: "/news/2026-photo-contest",
       image: "/news/2026-photo-contest/image.webp",
@@ -94,11 +100,11 @@
 
   const events = [
     {
-      name: "2026鳥羽丸写真コンテスト",
-      date: ["2026年08月01 ～ 10月08日12時まで"],
+      name: "第61回海学祭鳥羽丸体験乗船",
+      date: ["2026年12月05 ～ 12月06日"],
       target: ["鳥羽商船学生", "一般"],
       comment: "",
-      href: "/news/2026-photo-contest",
+      href: "/news/tobamaru-taiken-26",
     },
   ];
 </script>
