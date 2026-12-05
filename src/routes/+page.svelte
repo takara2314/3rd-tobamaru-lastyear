@@ -7,6 +7,12 @@
 
   const news = [
     {
+      name: "【お知らせ】2026鳥羽丸フォトコンテスト 賞状・副賞等の発送完了",
+      date: "2026-12-05",
+      href: "/news/2026-photo-contest-shipping",
+      image: "/news/2026-photo-contest-shipping/image.webp",
+    },
+    {
       name: "第61回海学祭鳥羽丸体験乗船者募集！",
       date: "2026-10-16",
       href: "/news/tobamaru-taiken-26",
